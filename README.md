@@ -154,6 +154,6 @@ MIT
 
 **If you like this, drop a ⭐ — it really helps!**
 
-Made with ☕ and an unreasonable love for `<script>` tags.
+Made with ☕ and an unreasonable love for vibe coding.
 
 </div>
